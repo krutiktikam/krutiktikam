@@ -1,11 +1,11 @@
 # Hi, I'm Krutik Tikam 👋
 
-### AI & Backend Engineer · Local LLMs, RAG & Computer Vision
+### Junior AI/ML & Backend Developer · Local LLMs, RAG & Computer Vision
 
 <p>
   <a href="https://www.linkedin.com/in/krutik-tikam-95339b286/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:krutiktikam7@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://krutiktikam.github.io/portfolio-website/#landing"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://krutiktikam.github.io/portfolio-website/#ai"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <img src="https://img.shields.io/badge/Location-Mumbai,%20India-ED1C24?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
 
@@ -15,31 +15,54 @@
 
 ### 🔭 Currently Working On
 
-- Hardening **AURA HUD**: tests, CI and an installable release.
-- Adding a correctness evaluation to **OmniMath-Local**.
+- **AURA HUD:** showcase README with screenshots and measured benchmarks, then an installable build.
+- **OmniMath-Local:** adding a correctness evaluation (right now it has tests, not an accuracy score).
 
 ### 👨‍💻 About Me
 
 - 🎓 **B.Sc. Computer Science** (AI & ML), class of 2026.
-- 🧠 **Focus:** AI systems that run on consumer hardware, measured for latency and memory.
-- 🛠️ **Experience:** Software engineering intern (Flask, PostgreSQL, React/Node.js); football data analyst (Wyscout).
-- 📚 **Learning:** CI/CD, Docker, ML evaluation, Japanese (beginner).
+- 🧠 **Focus:** AI systems that run on consumer hardware, with tests and CI around them.
+- 🛠️ **Experience:** Software engineering intern, Dec 2025 to Feb 2026 (Flask, PostgreSQL, React/Node.js); football match-event tagging at Hudl India (Wyscout), Aug to Oct 2026.
+- 📚 **Learning:** Docker, ML evaluation, Japanese (beginner).
 
 ---
 
 ### 🚀 Key Projects
 
-| Project | What it is and what I measured | Tech Stack |
+| Project | What it is and what I can show | Tech Stack |
 | :--- | :--- | :--- |
-| **[Sports Analyser](https://github.com/krutiktikam/Sports-Analyser)** | Soccer broadcast tracking. Fine-tuned YOLOv8 (**84.4% mAP@50** on the validation split, **92.0%** on players), a tracker using MobileNetV3 re-ID embeddings and camera-motion compensation, and homography onto a 2D pitch. | `YOLOv8` `PyTorch` `OpenCV` `MobileNetV3` |
-| **[OmniMath-Local](https://github.com/krutiktikam/omni-math)** | Local math and code reasoning backend: DeepSeek-R1 1.5B via Ollama, RAG over **12,393 text chunks** in ChromaDB, SymPy and AST verification. About **1.8 GB** total GPU memory on a 4 GB RTX 3050, **2.06 s** average latency. | `FastAPI` `ChromaDB` `Ollama` `SymPy` |
-| **[AURA HUD](https://github.com/krutiktikam/AURA-HUD)** | Offline desktop AI assistant: hotkey-summoned, Rust/Tauri shell (**6.5 MB** idle RAM, main process only), FastAPI sidecar, INT8 Faster-Whisper voice input, local LLM via Ollama. | `Tauri v2` `Rust` `React` `FastAPI` `Faster-Whisper` |
-| **[PokéArchitect](https://github.com/krutiktikam/poke-architect)** | Full-stack Pokémon team builder and battle analytics app deployed on Render, with 30+ REST endpoints. | `FastAPI` `React` `PostgreSQL` |
-| **[Football Any-latics](https://github.com/krutiktikam/footbal-anylatics-project)** | Match outcome pipeline: scraper, SQLite, feature engineering, XGBoost home/draw/away probabilities, Streamlit dashboard. | `Python` `XGBoost` `SQLite` `Streamlit` |
-| **[Robotic Arm RL](https://github.com/krutiktikam/blender-robotic-arm-simulation)** | Gymnasium environment around a 5-DOF Blender arm; PPO policy (Stable-Baselines3, 10,000 timesteps); headless runs at **700–850 FPS**. | `Python` `Gymnasium` `PPO` `Blender` |
-| **[NeuroRehab-BCI](https://github.com/krutiktikam/BCI-MotorImagery-Pipeline)** | 4-class EEG motor-imagery pipeline: preprocessing, EEGNet, LSL simulator, FastAPI server. Baseline model, still being improved. | `PyTorch` `EEGNet` `MNE` `FastAPI` |
+| **[AURA HUD](https://github.com/krutiktikam/AURA-HUD)** | Windows desktop AI assistant (not packaged yet): Dynamic-Island-style UI, Rust/Tauri v2 shell, FastAPI backend, local Ollama chat. Backend is loopback-only with a per-session bearer token on every route, and a test fails if any route is unauthenticated. Clipboard history is opt-in, and the default is pinned by a test. **CI on every PR** (ruff, pytest, UI build, clippy, cargo test); **133 tests passing**. | `Tauri v2` `Rust` `React` `FastAPI` `Ollama` `GitHub Actions` |
+| **[Sports Analyser](https://github.com/krutiktikam/Sports-Analyser)** | Soccer broadcast tracking. Fine-tuned YOLOv8 (**84.4% mAP@50** on the validation split, **92.0%** on players), a tracker using MobileNetV3 re-ID embeddings and camera-motion compensation, and homography onto a 105 x 68 m pitch. Fixed a frame-skip bug that inflated sprint speeds (max was above 65 km/h, now 36 km/h). | `YOLOv8` `PyTorch` `OpenCV` `MobileNetV3` |
+| **[OmniMath-Local](https://github.com/krutiktikam/omni-math)** | Local math and code reasoning backend: DeepSeek-R1 1.5B via Ollama, ChromaDB retrieval, SymPy verification of derivatives and polynomial equations, `ast` and Ruff checks on generated code. **18 checks passing on main**, including a guard test that fails if any `://localhost` URL appears in tracked Python files. <!-- TODO: re-add 12,393 chunks, 2.06 s latency and 1.8 GB GPU memory ONLY after a benchmark script is committed. --> | `FastAPI` `ChromaDB` `Ollama` `SymPy` |
+| **[PokéArchitect](https://github.com/krutiktikam/poke-architect)** | Full-stack Pokémon team builder and battle analytics app: React frontend on Vercel, FastAPI + PostgreSQL backend on Render, 30+ REST endpoints, 1,000+ species. | `FastAPI` `React` `PostgreSQL` |
+| **[Football Any-latics](https://github.com/krutiktikam/footbal-anylatics-project)** | Match outcome pipeline: scraper, SQLite, feature engineering, XGBoost home/draw/away probabilities, Streamlit dashboard. No accuracy evaluation yet. | `Python` `XGBoost` `SQLite` `Streamlit` |
+| **[Robotic Arm RL](https://github.com/krutiktikam/blender-robotic-arm-simulation)** | Gymnasium environment around a 5-DOF Blender arm; PPO policy (Stable-Baselines3, 10,000 timesteps, small-scale run); headless at **700–850 FPS**. | `Python` `Gymnasium` `PPO` `Blender` |
+| **[NeuroRehab-BCI](https://github.com/krutiktikam/BCI-MotorImagery-Pipeline)** | 4-class EEG motor-imagery pipeline: preprocessing, EEGNet, LSL simulator, FastAPI server. Baseline model only, still being improved. | `PyTorch` `EEGNet` `MNE` `FastAPI` |
 
 **In progress:** [Blender MCP](https://github.com/krutiktikam/Blender-MCP-Server), an extension of an open-source MCP server (see the repo for what I added).
+
+---
+
+### 🧪 How I Work
+
+I build with AI coding agents, and I keep a process around them so I can trust the result:
+
+- One branch = one task. Every PR carries raw command output as evidence and a **"Not verified"** section.
+- Deterministic checks first (`check.ps1`, pre-commit hook, CI), written rules last.
+- The model that writes the code is not the one that reviews it, and no AI reviewer is a merge gate. CI is.
+- Agents never commit or push; my own terminal is the ground truth.
+
+---
+
+### 🗺️ How Sports Analyser Works
+
+```mermaid
+flowchart LR
+    A[Broadcast frame] --> B[YOLOv8 detection]
+    B --> C[Fused tracker<br/>IoU + MobileNetV3 re-ID<br/>CIELAB team clustering<br/>camera-motion compensation]
+    C --> D[Homography to<br/>105 x 68 m pitch]
+    D --> E[Speeds in km/h<br/>CSV / JSON export]
+```
 
 ---
 
@@ -54,9 +77,9 @@
       <img src="https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
       <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
       <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Ollama-%238257E6?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+      <img src="https://img.shields.io/badge/Ollama-8257E6?style=flat-square" alt="Ollama" />
       <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/SQLite-074D5B?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
+      <img src="https://img.shields.io/badge/SQLite-074D5B?style=flat-square" alt="SQLite" />
     </td>
     <td width="50%" valign="top">
       <h4>⚙️ Backend & Systems</h4>
@@ -75,16 +98,10 @@
 
 ---
 
-### 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=krutiktikam&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Krutik's GitHub Stats" width="435" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=krutiktikam&layout=compact&theme=radical&hide_border=true" alt="Krutik's Top Languages" width="435" />
-</p>
-
----
-
 ### 🏆 Certifications
 
-- ☁️ **Cloud:** AWS Data Engineering for Generative AI Applications · AWS Connecting Systems and Machines for Industrial Manufacturing · Microsoft Azure Cloud Computing (SDP)
-- 🔬 **Machine Learning:** DeepLearning.AI Machine Learning Specialization · TensorFlow Developer Certificate
+Exam-based certificates (these show learning, not hands-on cloud work):
+
+- **Cloud:** AWS Data Engineering for Generative AI Applications · AWS Connecting Systems and Machines for Industrial Manufacturing · Microsoft Azure Cloud Computing (SDP)
+- **Machine Learning:** DeepLearning.AI Machine Learning Specialization · TensorFlow Developer Certificate
+- **In progress:** ExcelR Data Analytics
