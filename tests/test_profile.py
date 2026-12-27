@@ -96,13 +96,27 @@ class TestProfileAssets(unittest.TestCase):
             with self.subTest(color=color):
                 self.assertIn(color, combined_svgs)
 
-    def test_readme_has_only_workflow_mermaid_diagram(self) -> None:
+    def test_readme_mermaid_diagrams_and_removed_claims(self) -> None:
         readme = README_PATH.read_text(encoding="utf-8")
         self.assertNotIn("Architecture diagrams", readme)
         mermaid_blocks = re.findall(r"```mermaid(.*?)```", readme, flags=re.DOTALL)
-        self.assertEqual(len(mermaid_blocks), 1)
-        self.assertIn("One branch = one task", mermaid_blocks[0])
-        self.assertIn("CI merge gate", mermaid_blocks[0])
+        self.assertEqual(len(mermaid_blocks), 2)
+
+        omni_block, workflow_block = mermaid_blocks
+        self.assertIn("SymPy only", omni_block)
+        self.assertIn("ChromaDB", omni_block)
+        self.assertIn("DeepSeek-R1", omni_block)
+        self.assertIn("ast / Ruff checks", omni_block)
+        self.assertIn("One branch = one task", workflow_block)
+        self.assertIn("CI merge gate", workflow_block)
+
+        combined = readme + "\n" + CONFIG_PATH.read_text(encoding="utf-8") + "\n" + "\n".join(
+            p.read_text(encoding="utf-8") for p in ASSETS_DIR.glob("*.svg")
+        )
+        for forbidden in ("Robotic Arm RL", "arm.svg", "Blender MCP", "XGBoost", "krutiktikam/Sports-Analyser"):
+            with self.subTest(forbidden=forbidden):
+                self.assertNotIn(forbidden, combined)
+        self.assertFalse((ASSETS_DIR / "arm.svg").exists())
 
 
 if __name__ == "__main__":
