@@ -68,23 +68,12 @@
       "filename": "football.svg",
       "title": "Football Any-latics",
       "lines": [
-        "Scraper to XGBoost home/draw/away",
-        "probabilities with a dashboard."
+        "Prototype Streamlit player comparison",
+        "with an FBRef stats scraper."
       ],
-      "stack": "Python · XGBoost · Streamlit",
-      "highlight": "SQLite pipeline",
+      "stack": "Python · Streamlit · SQLite",
+      "highlight": "SQLite caching",
       "icon": "bars"
-    },
-    {
-      "filename": "arm.svg",
-      "title": "Robotic Arm RL",
-      "lines": [
-        "Gymnasium environment around a 5-DOF",
-        "Blender arm with a PPO policy."
-      ],
-      "stack": "Python · PPO · Blender",
-      "highlight": "700–850 FPS headless",
-      "icon": "arm"
     }
   ]
 }

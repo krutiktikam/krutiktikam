@@ -54,12 +54,6 @@ def icon_markup(name: str, color: str) -> str:
             f'<rect x="8.4" y="7" width="3.2" height="10" rx="0.8" fill="{color}"/>'
             f'<rect x="13.8" y="3" width="3.2" height="14" rx="0.8" fill="{color}"/>'
         ),
-        "arm": (
-            f'<path d="M4 16h12M6 16l3-6 5-3 2 2" fill="none" stroke="{color}" stroke-width="1.6" '
-            f'stroke-linecap="round" stroke-linejoin="round"/>'
-            f'<circle cx="9" cy="10" r="1.5" fill="{color}"/>'
-            f'<circle cx="14" cy="7" r="1.5" fill="{color}"/>'
-        ),
     }
     body = icons.get(name)
     if not body:

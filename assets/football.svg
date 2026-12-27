@@ -47,11 +47,11 @@
     </g>
     <g transform="translate(242, 16)" opacity="0.85"><rect x="3" y="11" width="3.2" height="6" rx="0.8" fill="#38BDF8"/><rect x="8.4" y="7" width="3.2" height="10" rx="0.8" fill="#38BDF8"/><rect x="13.8" y="3" width="3.2" height="14" rx="0.8" fill="#38BDF8"/></g>
     <text x="18" y="34" font-size="18" fill="#F25F81" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700">Football Any-latics</text>
-    <text x="18" y="58" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">Scraper to XGBoost home/draw/away</text>
-    <text x="18" y="75" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">probabilities with a dashboard.</text>
-    <text x="18" y="114" font-size="12" fill="#8B949E" font-family="Segoe UI,Helvetica,Arial,sans-serif">Python · XGBoost · Streamlit</text>
+    <text x="18" y="58" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">Prototype Streamlit player comparison</text>
+    <text x="18" y="75" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">with an FBRef stats scraper.</text>
+    <text x="18" y="114" font-size="12" fill="#8B949E" font-family="Segoe UI,Helvetica,Arial,sans-serif">Python · Streamlit · SQLite</text>
     <circle class="dot-halo" cx="23" cy="132" r="5" fill="#F8D866" opacity="0"/>
     <circle class="dot" cx="23" cy="132" r="5" fill="#F8D866"/>
-    <text x="35" y="136" font-size="12" fill="#F8D866" font-family="Segoe UI,Helvetica,Arial,sans-serif">SQLite pipeline</text>
+    <text x="35" y="136" font-size="12" fill="#F8D866" font-family="Segoe UI,Helvetica,Arial,sans-serif">SQLite caching</text>
   </g>
 </svg>

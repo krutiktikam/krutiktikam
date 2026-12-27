@@ -17,11 +17,10 @@ B.Sc. Computer Science (AI & ML), 2026 · Interned at Talent Corner HR Services 
 <div align="center">
 
 <a href="https://github.com/krutiktikam/AURA-HUD"><img src="./assets/aura.svg" width="32%" alt="AURA HUD" /></a>
-<a href="https://github.com/krutiktikam/Sports-Analyser"><img src="./assets/sports.svg" width="32%" alt="Sports Analyser" /></a>
+<img src="./assets/sports.svg" width="32%" alt="Sports Analyser" />
 <a href="https://github.com/krutiktikam/omni-math"><img src="./assets/omni.svg" width="32%" alt="OmniMath-Local" /></a>
 <a href="https://github.com/krutiktikam/poke-architect"><img src="./assets/poke.svg" width="32%" alt="PokéArchitect" /></a>
 <a href="https://github.com/krutiktikam/footbal-anylatics-project"><img src="./assets/football.svg" width="32%" alt="Football Any-latics" /></a>
-<a href="https://github.com/krutiktikam/blender-robotic-arm-simulation"><img src="./assets/arm.svg" width="32%" alt="Robotic Arm RL" /></a>
 
 <a href="https://github.com/krutiktikam?tab=repositories"><img src="https://img.shields.io/badge/ALL_REPOS-2962FF?style=for-the-badge&logo=github&logoColor=white" alt="ALL REPOS" /></a>
 
@@ -62,9 +61,9 @@ B.Sc. Computer Science (AI & ML), 2026 · Interned at Talent Corner HR Services 
 | :-- | :-- | :-- |
 | Back end | Python, FastAPI, Flask, REST | AURA HUD, PokéArchitect, internship |
 | Front end / desktop | React, TypeScript, Rust, Tauri | AURA HUD, PokéArchitect |
-| Data | PostgreSQL, SQLite, XGBoost, Streamlit | Internship, Football Any-latics |
+| Data | PostgreSQL, SQLite, Streamlit | Internship, Football Any-latics |
 | AI / ML | PyTorch, YOLOv8, OpenCV, Ollama, ChromaDB | Sports Analyser, OmniMath |
-| Testing | pytest, cargo test, Ruff, Clippy, GitHub Actions, Postman | AURA HUD, internship |
+| Testing | pytest, Vitest, Playwright, cargo test, Ruff, Clippy, GitHub Actions, Postman | AURA HUD, PokéArchitect, internship |
 | Learning | Docker, ML evaluation, Power BI / Tableau (ExcelR, in progress), Japanese (beginner) | |
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -76,11 +75,26 @@ B.Sc. Computer Science (AI & ML), 2026 · Interned at Talent Corner HR Services 
 | AURA HUD | ✅ 133 tests, CI | ⬜ Benchmarks pending | ⬜ Not packaged yet |
 | Sports Analyser | Not listed | ✅ Detection mAP | Source on GitHub |
 | OmniMath-Local | ✅ 18 checks | ⬜ Accuracy pending | Source on GitHub |
-| PokéArchitect | Not listed | Not applicable | ✅ Deployed (Vercel + Render) |
-| [Football Any-latics](https://github.com/krutiktikam/footbal-anylatics-project) | Not listed | ⬜ No accuracy evaluation | Source on GitHub |
-| [Robotic Arm RL](https://github.com/krutiktikam/blender-robotic-arm-simulation) | Not listed | Small-scale PPO run (10,000 steps) | Source on GitHub |
+| PokéArchitect | pytest, Vitest, Playwright | Not applicable | ✅ Deployed (Vercel + Render) |
+| [Football Any-latics](https://github.com/krutiktikam/footbal-anylatics-project) | Not listed | Not applicable | Prototype Streamlit player-comparison dashboard (FBRef stats scraper, SQLite caching) |
 | [NeuroRehab-BCI](https://github.com/krutiktikam/BCI-MotorImagery-Pipeline) | Not listed | ⬜ Baseline model only | Source on GitHub |
-| [Blender MCP](https://github.com/krutiktikam/Blender-MCP-Server) (extends open source) | Not listed | Not listed | 🔨 In progress |
+
+<details>
+<summary><b>OmniMath-Local flow</b></summary>
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1F2030','primaryTextColor':'#C9D1D9','primaryBorderColor':'#F25F81','lineColor':'#F8D866'}}}%%
+flowchart LR
+    Q["Query"] --> API["FastAPI"]
+    API -->|math| S["SymPy only"]
+    API -->|code| R[("ChromaDB")]
+    R --> M["DeepSeek-R1"]
+    M --> L["ast / Ruff checks"]
+    S --> O["Response"]
+    L --> O
+```
+
+</details>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
