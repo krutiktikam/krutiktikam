@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="170" viewBox="0 0 850 170" role="img" aria-label="Hi, I&#x27;m Krutik Tikam - Python Backend &amp; AI/ML Developer">
+  <defs>
+    <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F25F81"/>
+      <stop offset="50%" stop-color="#F8D866"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="card-clip">
+      <rect x="0" y="0" width="850" height="170" rx="12"/>
+    </clipPath>
+    <clipPath id="role-clip">
+      <rect class="type-mask" x="220" y="72" width="410" height="32"/>
+    </clipPath>
+    <style>
+      @keyframes typing {
+        0% { width: 0px; }
+        100% { width: 410px; }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      @keyframes barShift {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.55; }
+      }
+      .type-mask {
+        animation: typing 2.1s steps(32, end) 0.15s 1 backwards;
+      }
+      .top-bar {
+        animation: barShift 4s ease-in-out infinite;
+      }
+      .win-dot-1 { animation: dotPulse 3.2s ease-in-out 0s infinite; }
+      .win-dot-2 { animation: dotPulse 3.2s ease-in-out 0.4s infinite; }
+      .win-dot-3 { animation: dotPulse 3.2s ease-in-out 0.8s infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .type-mask, .top-bar, .win-dot-1, .win-dot-2, .win-dot-3 {
+          animation: none !important;
+          opacity: 1 !important;
+        }
+        .type-mask {
+          width: 410px !important;
+        }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#card-clip)">
+    <rect x="0.5" y="0.5" width="849" height="169" rx="12" fill="#1F2030" stroke="#30363D"/>
+    <rect class="top-bar" x="0" y="0" width="850" height="4" fill="url(#accent-grad)"/>
+  </g>
+  <circle class="win-dot-1" cx="24" cy="22" r="4.5" fill="#F25F81"/>
+  <circle class="win-dot-2" cx="40" cy="22" r="4.5" fill="#F8D866"/>
+  <circle class="win-dot-3" cx="56" cy="22" r="4.5" fill="#38BDF8"/>
+  <text x="425" y="56" font-size="30" fill="#FFFFFF" font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle" font-weight="700">Hi, I&#x27;m Krutik Tikam</text>
+  <text x="425" y="94" font-size="19" fill="#38BDF8" font-family="Consolas,Menlo,monospace" text-anchor="middle" clip-path="url(#role-clip)">Python Backend &amp; AI/ML Developer</text>
+  <text x="425" y="126" font-size="15" fill="#F8D866" font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">Local LLMs · Computer Vision · Full-Stack · Data</text>
+  <text x="425" y="151" font-size="13" fill="#8B949E" font-family="Segoe UI,Helvetica,Arial,sans-serif" text-anchor="middle">Thane West, Mumbai · Remote (India) · Full-time from January 2027</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-label="Robotic Arm RL">
+  <defs>
+    <clipPath id="card-clip-5">
+      <rect x="0.5" y="0.5" width="279" height="149" rx="8"/>
+    </clipPath>
+    <style>
+      @keyframes cardFadeIn {
+        from { opacity: 0.01; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.65; }
+      }
+      @keyframes haloPulse {
+        0% { opacity: 0.45; transform: scale(1); }
+        70%, 100% { opacity: 0; transform: scale(2.15); }
+      }
+      .card {
+        animation: cardFadeIn 0.65s ease-out 0.60s 1 backwards;
+      }
+      .dot {
+        animation: dotPulse 2.6s ease-in-out 1.75s infinite;
+      }
+      .dot-halo {
+        transform-origin: 23px 132px;
+        animation: haloPulse 2.6s ease-out 1.75s infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card, .dot, .dot-halo {
+          animation: none !important;
+          transform: none !important;
+        }
+        .card, .dot {
+          opacity: 1 !important;
+        }
+        .dot-halo {
+          opacity: 0 !important;
+        }
+      }
+    </style>
+  </defs>
+  <g class="card">
+    <g clip-path="url(#card-clip-5)">
+      <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#1F2030" stroke="#30363D"/>
+      <rect x="0" y="0" width="280" height="3" fill="#F25F81"/>
+    </g>
+    <g transform="translate(242, 16)" opacity="0.85"><path d="M4 16h12M6 16l3-6 5-3 2 2" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9" cy="10" r="1.5" fill="#38BDF8"/><circle cx="14" cy="7" r="1.5" fill="#38BDF8"/></g>
+    <text x="18" y="34" font-size="18" fill="#F25F81" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700">Robotic Arm RL</text>
+    <text x="18" y="58" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">Gymnasium environment around a 5-DOF</text>
+    <text x="18" y="75" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">Blender arm with a PPO policy.</text>
+    <text x="18" y="114" font-size="12" fill="#8B949E" font-family="Segoe UI,Helvetica,Arial,sans-serif">Python · PPO · Blender</text>
+    <circle class="dot-halo" cx="23" cy="132" r="5" fill="#F8D866" opacity="0"/>
+    <circle class="dot" cx="23" cy="132" r="5" fill="#F8D866"/>
+    <text x="35" y="136" font-size="12" fill="#F8D866" font-family="Segoe UI,Helvetica,Arial,sans-serif">700–850 FPS headless</text>
+  </g>
+</svg>
