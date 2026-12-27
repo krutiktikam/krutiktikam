@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="150" viewBox="0 0 280 150" role="img" aria-label="PokéArchitect">
+  <defs>
+    <clipPath id="card-clip-3">
+      <rect x="0.5" y="0.5" width="279" height="149" rx="8"/>
+    </clipPath>
+    <style>
+      @keyframes cardFadeIn {
+        from { opacity: 0.01; transform: translateY(6px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes dotPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.65; }
+      }
+      @keyframes haloPulse {
+        0% { opacity: 0.45; transform: scale(1); }
+        70%, 100% { opacity: 0; transform: scale(2.15); }
+      }
+      .card {
+        animation: cardFadeIn 0.65s ease-out 0.36s 1 backwards;
+      }
+      .dot {
+        animation: dotPulse 2.6s ease-in-out 1.05s infinite;
+      }
+      .dot-halo {
+        transform-origin: 23px 132px;
+        animation: haloPulse 2.6s ease-out 1.05s infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .card, .dot, .dot-halo {
+          animation: none !important;
+          transform: none !important;
+        }
+        .card, .dot {
+          opacity: 1 !important;
+        }
+        .dot-halo {
+          opacity: 0 !important;
+        }
+      }
+    </style>
+  </defs>
+  <g class="card">
+    <g clip-path="url(#card-clip-3)">
+      <rect x="0.5" y="0.5" width="279" height="149" rx="8" fill="#1F2030" stroke="#30363D"/>
+      <rect x="0" y="0" width="280" height="3" fill="#F25F81"/>
+    </g>
+    <g transform="translate(242, 16)" opacity="0.85"><rect x="3" y="3" width="6" height="6" rx="1.2" fill="none" stroke="#38BDF8" stroke-width="1.5"/><rect x="11" y="3" width="6" height="6" rx="1.2" fill="none" stroke="#38BDF8" stroke-width="1.5"/><rect x="3" y="11" width="6" height="6" rx="1.2" fill="none" stroke="#38BDF8" stroke-width="1.5"/><rect x="11" y="11" width="6" height="6" rx="1.2" fill="#38BDF8" fill-opacity="0.35" stroke="#38BDF8" stroke-width="1.5"/></g>
+    <text x="18" y="34" font-size="18" fill="#F25F81" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="700">PokéArchitect</text>
+    <text x="18" y="58" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">Pokémon team builder and battle</text>
+    <text x="18" y="75" font-size="13" fill="#C9D1D9" font-family="Segoe UI,Helvetica,Arial,sans-serif">analytics web app.</text>
+    <text x="18" y="114" font-size="12" fill="#8B949E" font-family="Segoe UI,Helvetica,Arial,sans-serif">React · FastAPI · PostgreSQL</text>
+    <circle class="dot-halo" cx="23" cy="132" r="5" fill="#F8D866" opacity="0"/>
+    <circle class="dot" cx="23" cy="132" r="5" fill="#F8D866"/>
+    <text x="35" y="136" font-size="12" fill="#F8D866" font-family="Segoe UI,Helvetica,Arial,sans-serif">30+ REST endpoints</text>
+  </g>
+</svg>

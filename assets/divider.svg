@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="16" viewBox="0 0 850 16" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="div-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F25F81" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#F25F81" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#F8D866" stop-opacity="1"/>
+      <stop offset="72%" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="div-clip">
+      <rect x="0" y="7" width="850" height="2" rx="1"/>
+    </clipPath>
+    <style>
+      @keyframes slideBeam {
+        0% { transform: translateX(-340px); }
+        50% { transform: translateX(340px); }
+        100% { transform: translateX(-340px); }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+      .beam {
+        animation: slideBeam 6s ease-in-out infinite;
+      }
+      .node {
+        animation: nodePulse 2.6s ease-in-out infinite;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .beam, .node {
+          animation: none !important;
+          transform: none !important;
+          opacity: 1 !important;
+        }
+      }
+    </style>
+  </defs>
+  <rect x="0" y="7" width="850" height="2" rx="1" fill="#30363D" opacity="0.55"/>
+  <g clip-path="url(#div-clip)">
+    <rect class="beam" x="205" y="7" width="440" height="2" rx="1" fill="url(#div-beam)"/>
+  </g>
+  <circle class="node" cx="425" cy="8" r="3" fill="#F8D866"/>
+</svg>

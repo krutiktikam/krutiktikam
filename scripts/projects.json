@@ -1,0 +1,90 @@
+{
+  "theme": {
+    "background": "#1F2030",
+    "border": "#30363D",
+    "pink": "#F25F81",
+    "gold": "#F8D866",
+    "text": "#C9D1D9",
+    "white": "#FFFFFF",
+    "muted": "#8B949E",
+    "cyan": "#38BDF8"
+  },
+  "header": {
+    "filename": "header.svg",
+    "greeting": "Hi, I'm Krutik Tikam",
+    "role": "Python Backend & AI/ML Developer",
+    "focus": "Local LLMs · Computer Vision · Full-Stack · Data",
+    "location": "Thane West, Mumbai · Remote (India) · Full-time from January 2027"
+  },
+  "divider": {
+    "filename": "divider.svg"
+  },
+  "projects": [
+    {
+      "filename": "aura.svg",
+      "title": "AURA HUD",
+      "lines": [
+        "Windows desktop AI assistant with",
+        "local LLM chat through Ollama."
+      ],
+      "stack": "Rust · React · FastAPI",
+      "highlight": "133 tests · CI",
+      "icon": "cpu"
+    },
+    {
+      "filename": "sports.svg",
+      "title": "Sports Analyser",
+      "lines": [
+        "Player tracking on soccer broadcast",
+        "video, mapped onto a pitch model."
+      ],
+      "stack": "YOLOv8 · PyTorch · OpenCV",
+      "highlight": "84.4% mAP@50 (val)",
+      "icon": "pitch"
+    },
+    {
+      "filename": "omni.svg",
+      "title": "OmniMath-Local",
+      "lines": [
+        "Local math and code reasoning back end",
+        "with verification checks."
+      ],
+      "stack": "FastAPI · ChromaDB · SymPy",
+      "highlight": "18 checks on main",
+      "icon": "sigma"
+    },
+    {
+      "filename": "poke.svg",
+      "title": "PokéArchitect",
+      "lines": [
+        "Pokémon team builder and battle",
+        "analytics web app."
+      ],
+      "stack": "React · FastAPI · PostgreSQL",
+      "highlight": "30+ REST endpoints",
+      "icon": "grid"
+    },
+    {
+      "filename": "football.svg",
+      "title": "Football Any-latics",
+      "lines": [
+        "Scraper to XGBoost home/draw/away",
+        "probabilities with a dashboard."
+      ],
+      "stack": "Python · XGBoost · Streamlit",
+      "highlight": "SQLite pipeline",
+      "icon": "bars"
+    },
+    {
+      "filename": "arm.svg",
+      "title": "Robotic Arm RL",
+      "lines": [
+        "Gymnasium environment around a 5-DOF",
+        "Blender arm with a PPO policy."
+      ],
+      "stack": "Python · PPO · Blender",
+      "highlight": "700–850 FPS headless",
+      "icon": "arm"
+    }
+  ]
+}
